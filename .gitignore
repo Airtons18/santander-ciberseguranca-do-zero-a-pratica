@@ -1,0 +1,11 @@
+# Segredos e credenciais locais (NUNCA subir para o GitHub)
+.env
+*.key
+
+# Logs capturados durante testes locais (evitar vazamento de dados digitados)
+log.txt
+*.log
+
+# Cache Python
+__pycache__/
+*.pyc
